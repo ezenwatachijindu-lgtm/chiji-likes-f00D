@@ -1,0 +1,10 @@
+{
+  "name": "general-knowledge-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "main": "quiz.js",
+  "scripts": {
+    "start": "node quiz.js",
+    "test": "node test.js"
+  }
+}
